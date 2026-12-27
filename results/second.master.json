@@ -1,0 +1,86 @@
+{
+ "player": "second.mjs",
+ "playerSha256": "39712802371794b1b0016c7369fb0a84bdc557d91a4ade214129ee4eed125a71",
+ "scorerSha256": "51fabe4f9b3c3b12a34bdb484f10a303f3a063c73d69cf53ddd827f1a07d95e5",
+ "gameSha256": "a3188b4e205bf21c14d2917446136ac3f10efb78364831009c19960305fa5f4b",
+ "settings": {
+  "level": "Crown Kiln",
+  "difficulty": "Master",
+  "limitSeconds": 240,
+  "decisionsPerSecond": 20,
+  "width": 640,
+  "height": 360,
+  "reactionSeconds": 0
+ },
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "runs": [
+  {
+   "seed": 101,
+   "won": true,
+   "deaths": 0,
+   "seconds": 79.902,
+   "healthLost": 45,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "6ed9c6a8aed34797"
+  },
+  {
+   "seed": 102,
+   "won": true,
+   "deaths": 0,
+   "seconds": 75.251,
+   "healthLost": 0,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "ffa11470e46f515d"
+  },
+  {
+   "seed": 103,
+   "won": true,
+   "deaths": 0,
+   "seconds": 81.252,
+   "healthLost": 0,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "27d6828ebffbee52"
+  },
+  {
+   "seed": 104,
+   "won": true,
+   "deaths": 0,
+   "seconds": 83.152,
+   "healthLost": 10,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "08f08e51cb6647ae"
+  },
+  {
+   "seed": 105,
+   "won": true,
+   "deaths": 0,
+   "seconds": 84.852,
+   "healthLost": 12,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "8aeeb4c8134c6b72"
+  }
+ ],
+ "total": {
+  "runs": 5,
+  "wins": 5,
+  "deaths": 0,
+  "winsWithoutDying": 5,
+  "winsUntouched": 2,
+  "healthLost": 67,
+  "seconds": 404.409,
+  "bestCleanSeconds": 75.251
+ },
+ "chrome": "Chrome/156.0.8078.47",
+ "pageErrors": []
+}

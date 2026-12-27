@@ -1,0 +1,86 @@
+{
+ "player": "second.mjs",
+ "playerSha256": "39712802371794b1b0016c7369fb0a84bdc557d91a4ade214129ee4eed125a71",
+ "scorerSha256": "51fabe4f9b3c3b12a34bdb484f10a303f3a063c73d69cf53ddd827f1a07d95e5",
+ "gameSha256": "a3188b4e205bf21c14d2917446136ac3f10efb78364831009c19960305fa5f4b",
+ "settings": {
+  "level": "Crown Kiln",
+  "difficulty": "Journeyman",
+  "limitSeconds": 240,
+  "decisionsPerSecond": 20,
+  "width": 640,
+  "height": 360,
+  "reactionSeconds": 0
+ },
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "runs": [
+  {
+   "seed": 1,
+   "won": true,
+   "deaths": 0,
+   "seconds": 79.152,
+   "healthLost": 11,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "4bb74daab950f19b"
+  },
+  {
+   "seed": 2,
+   "won": true,
+   "deaths": 0,
+   "seconds": 70.151,
+   "healthLost": 9,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "f37eac2a2ba414bc"
+  },
+  {
+   "seed": 3,
+   "won": true,
+   "deaths": 0,
+   "seconds": 69.101,
+   "healthLost": 35,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "f56cf2ca51523c4f"
+  },
+  {
+   "seed": 4,
+   "won": true,
+   "deaths": 0,
+   "seconds": 72.151,
+   "healthLost": 0,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "2feab881b3a6db6e"
+  },
+  {
+   "seed": 5,
+   "won": true,
+   "deaths": 0,
+   "seconds": 73.151,
+   "healthLost": 21,
+   "diedAt": [],
+   "bossLeft": 0,
+   "fight": "988cc5316cb6f904"
+  }
+ ],
+ "total": {
+  "runs": 5,
+  "wins": 5,
+  "deaths": 0,
+  "winsWithoutDying": 5,
+  "winsUntouched": 1,
+  "healthLost": 76,
+  "seconds": 363.706,
+  "bestCleanSeconds": 69.101
+ },
+ "chrome": "Chrome/156.0.8078.47",
+ "pageErrors": []
+}
